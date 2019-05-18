@@ -1,7 +1,7 @@
 Hanabi Doc
 ===
 
-# General Main Conventions that are used throughout code:
+# Main Conventions that are used throughout code:
 
 
 ### Phase: 
