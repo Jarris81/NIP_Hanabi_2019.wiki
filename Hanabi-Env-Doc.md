@@ -61,9 +61,10 @@ One episode comprises all state-action transitions within one game
 ### Step: 
 Single Step/Interaction between one agent and the environment
 
+# Quickstart with Dopamine-Framework(suggested)
+- TBD: For now check out how it's implemented in the agents/rainbow/train file
 
-Quickstart 
-===
+# Quickstart with Env-only 
 ```
 environment = rl_env.make()
 config = { 'players': 5 }
