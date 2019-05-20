@@ -10,7 +10,7 @@ Environment names are passed as strings into constructor of HanabiEnv via
 ```
 run_experiment.create_environment(game_type='Hanabi-Small', num_players=4) 
 ```
-## Hanabi-Full/Hanabi-Full-CardKnowledge
+## Hanabi-Full or Hanabi-Full-CardKnowledge
 - colors: 5
 - ranks: 5
 - players: adjustable
