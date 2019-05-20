@@ -6,6 +6,7 @@ SEER: Player sees all cards, including own ones
 MINIMAL: No memory about past hints included
 
 # Available variations of Environment
+Environment names are passed as strings into constructor of HanabiEnv via run_experiment.create_environment(game_type='Hanabi-Small', num_players=4) method
 ## Hanabi-Full/Hanabi-Full-CardKnowledge
 - colors: 5
 - ranks: 5
