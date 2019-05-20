@@ -1,9 +1,9 @@
 Hanabi Doc
 ===
 ### Observation Types:
-CARD_KNOWLEDGE: Player has all information about past hints
-SEER: Player sees all cards, including own ones
-MINIMAL: No memory about past hints included
+- CARD_KNOWLEDGE: Player has all information about past hints
+- SEER: Player sees all cards, including own ones
+- MINIMAL: No memory about past hints included
 
 # Available variations of Environment
 Environment names are passed as strings into constructor of HanabiEnv via 
