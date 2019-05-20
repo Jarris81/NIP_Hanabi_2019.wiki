@@ -30,15 +30,15 @@ These instructions have been tested using Ubuntu 18.04.1 LTS.
     Set up automated database backups:
         crontab -e
 
-# Every day, backup the "hanabi" database
-0 0 * * * /root/go/src/github.com/Zamiell/hanabi-live/make_database_dump.sh
+    # Every day, backup the "hanabi" database
+        0 0 * * * /root/go/src/github.com/Zamiell/hanabi-live/make_database_dump.sh
 
-COMPILE:
-cd "$HOME/go/src/github.com/Zamiell/hanabi-live/src/"
-go install
+    COMPILE:
+        cd "$HOME/go/src/github.com/Zamiell/hanabi-live/src/"
+        go install
 
-RUN:
-[for some reason you HAVE to start from here !] cd "$HOME/go" 
-sudo "$GOPATH/bin/src" 
-server should run now
-open a browser and type localhost
+    RUN:
+        [for some reason you HAVE to start from here !] cd "$HOME/go" 
+        sudo "$GOPATH/bin/src" 
+        server should run now
+        open a browser and type localhost
