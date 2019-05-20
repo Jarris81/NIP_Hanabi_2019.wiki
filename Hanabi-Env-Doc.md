@@ -6,8 +6,7 @@ SEER: Player sees all cards, including own ones
 kMinimal: No memory about past hints included
 
 # Available variations of Environment
-- Hanabi-Full/Hanabi-Full-CardKnowledge
-
+## Hanabi-Full/Hanabi-Full-CardKnowledge
 colors: 5
 ranks: 5
 players: adjustable
