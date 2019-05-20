@@ -3,16 +3,42 @@ Hanabi Doc
 ### Observation Types:
 CARD_KNOWLEDGE: Player has all information about past hints
 SEER: Player sees all cards, including own ones
-kMinimal: No memory about past hints included
+MINIMAL: No memory about past hints included
 
 # Available variations of Environment
 ## Hanabi-Full/Hanabi-Full-CardKnowledge
-colors: 5
-ranks: 5
-players: adjustable
-info_tokens: 8
-life_tokens: 3
-observation_type: CARD_KNOWLEDGE.value
+- colors: 5
+- ranks: 5
+- players: adjustable
+- info_tokens: 8
+- life_tokens: 3
+- observation_type: CARD_KNOWLEDGE
+
+## Hanabi-Full-Minimal
+- colors: 5
+- ranks: 5
+- players: adjustable
+- info_tokens: 8
+- life_tokens: 3
+- observation_type: MINIMAL
+
+## Hanabi-Small
+- colors: 2
+- ranks: 5
+- players: adjustable
+- hand_size: 2
+- info_tokens: 3
+- life_tokens: 1
+- observation_type: CARD_KNOWLEDGE
+
+## Hanabi-Very-Small
+- colors: 1
+- ranks: 5
+- players: adjustable
+- hand_size: 2
+- info_tokens: 3
+- life_tokens: 1
+- observation_type: CARD_KNOWLEDGE
 
 
 # Main Loop conventions that are used throughout code:
