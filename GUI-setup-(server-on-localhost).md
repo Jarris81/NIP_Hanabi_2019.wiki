@@ -15,7 +15,7 @@ These instructions have been tested using Ubuntu 18.04.1 LTS.
         sudo mysql_secure_installation
             Follow the prompts.
     Unpack the server to GOPATH:
-	unzip UI/go.zip to "$GOPATH/"
+	 unzip UI/go.zip to "$GOPATH/"
     Install the project dependencies:
         cd "$GOPATH/src/github.com/Zamiell/hanabi-live/install"
         ./install_dependencies
