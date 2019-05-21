@@ -23,7 +23,6 @@ These instructions have been tested using Ubuntu 18.04.1 LTS.
         sudo mysql -u root -p
             CREATE DATABASE hanabi;
             CREATE USER 'hanabiuser'@'localhost' IDENTIFIED BY 'pass';
-            (change the password to something else)
             GRANT ALL PRIVILEGES ON hanabi.* to 'hanabiuser'@'localhost';
             FLUSH PRIVILEGES;
         ./install/install_database_schema.sh
