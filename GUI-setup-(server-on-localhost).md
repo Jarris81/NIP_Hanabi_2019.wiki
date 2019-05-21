@@ -26,11 +26,6 @@ These instructions have been tested using Ubuntu 18.04.1 LTS.
             GRANT ALL PRIVILEGES ON hanabi.* to 'hanabiuser'@'localhost';
             FLUSH PRIVILEGES;
         ./install/install_database_schema.sh
-    Set up automated database backups:
-        crontab -e
-
-    # Every day, backup the "hanabi" database
-        0 0 * * * /root/go/src/github.com/Zamiell/hanabi-live/make_database_dump.sh
 
     COMPILE:
         cd "$HOME/go/src/github.com/Zamiell/hanabi-live/src/"
