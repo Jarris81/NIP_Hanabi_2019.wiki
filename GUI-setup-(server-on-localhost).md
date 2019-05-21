@@ -36,8 +36,10 @@ These instructions have been tested using Ubuntu 18.04.1 LTS.
         cd "$HOME/go/src/github.com/Zamiell/hanabi-live/src/"
         go install
 
-    RUN:
+    RUN SERVER:
         [for some reason you HAVE to start from here !] cd "$HOME/go" 
         sudo "$GOPATH/bin/src" 
         server should run now
         open a browser and type localhost
+    USE AGENTS:
+        run the client.py via python3 from within the deepmind repo. They will automatically connect to games opened
