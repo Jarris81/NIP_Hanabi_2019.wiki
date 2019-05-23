@@ -252,10 +252,11 @@ Args:
 
 
 # Encodings
-## Card Encoding
+## Game State Encoding
 Encoded State Vector that is used by RL Agent Networks comprises the following components:
 
 - EncodedHands: 
+
 Enocded cards in all other player's hands (excluding our unknown hand),
 and whether the hand is missing a card for all players (when deck is empty.)
 Each card in a hand is encoded with a one-hot representation using
