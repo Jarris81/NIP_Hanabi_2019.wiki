@@ -1,7 +1,7 @@
-#Rule Based Bots 
+# Rule Based Bots 
 For comparison and benchmarking, we have also implemented rule based agents or RB-agents. The RB-agents play the hanabi game by following defined rules, and therefore need no training. We also use these rule based agents to train the RL-agents, and to evaluate if the RL-agents can learn the strategies of the RB-agents.
 
-#Simple Bot 
+## Simple Bot 
 The Simple Bot is based on the Simple Agent from https://github.com/Quuxplusone/Hanabi. Simple Agent follows a couple of simple rules to play hanabi, and assumes all other players also follow these rules:
 1. Any color hint on a card means this card is playable
 2. A value hint is not necessary playable. If your left partner gave a value hint on your oldest card, all cards revealed in this hit are not directly playable (see point 5).
