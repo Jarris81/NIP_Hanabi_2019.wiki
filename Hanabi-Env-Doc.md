@@ -255,11 +255,49 @@ Args:
 ## Game State Encoding
 Encoded State Vector that is used by RL Agent Networks comprises the following components:
 
-- EncodedHands: 
-
-Enocded cards in all other player's hands (excluding our unknown hand),
+### EncodedHands: 
+Encoded cards in all other player's hands (excluding our unknown hand),
 and whether the hand is missing a card for all players (when deck is empty.)
 Each card in a hand is encoded with a one-hot representation using
 <num_colors> * <num_ranks> bits (25 bits in a standard game) per card.
+### Encode Board:
+Encode the board, including:
+- remaining deck size
+(max_deck_size - num_players * hand_size bits; thermometer)
+- state of the fireworks (<num_ranks> bits per color; one-hot)
+- information tokens remaining (max_information_tokens bits; thermometer)
+- life tokens remaining (max_life_tokens bits; thermometer)
+We note several features use a thermometer representation instead of one-hot.
+For example, life tokens could be: 000 (0), 100 (1), 110 (2), 111 (3).
+Returns the number of entries written to the encoding.
 
-- 
+### Encode Discard Pile:
+Encode the discard pile. (max_deck_size bits)
+Encoding is in color-major ordering, as in kColorStr ("RYGWB"), with each
+color and rank using a thermometer to represent the number of cards
+discarded. For example, in a standard game, there are 3 cards of lowest rank
+(1), 1 card of highest rank (5), 2 of all else. So each color would be
+ordered like so:
+
+   LLL      H
+   1100011101
+
+This means for this color:
+- 2 cards of the lowest rank have been discarded
+- none of the second lowest rank have been discarded
+- both of the third lowest rank have been discarded
+- one of the second highest rank have been discarded
+- the highest rank card has been discarded
+Returns the number of entries written to the encoding.
+### Encode Last Action:
+Encode the last player action (not chance's deal of cards). This encodes:
+- Acting player index, relative to ourself (<num_players> bits; one-hot)
+- The MoveType (4 bits; one-hot)
+- Target player index, relative to acting player, if a reveal move
+(<num_players> bits; one-hot)
+- Color revealed, if a reveal color move (<num_colors> bits; one-hot)
+- Rank revealed, if a reveal rank move (<num_ranks> bits; one-hot)
+- Reveal outcome (<hand_size> bits; each bit is 1 if the card was hinted at)
+- Position played/discarded (<hand_size> bits; one-hot)
+- Card played/discarded (<num_colors> * <num_ranks> bits; one-hot)
+Returns the number of entries written to the encoding.
