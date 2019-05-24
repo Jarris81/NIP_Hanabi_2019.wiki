@@ -312,11 +312,12 @@ R    Y    G    W    B \
 Similarly, if the player revealed that one of your other cards was green, you
 would know that this card could not be green, resulting in:
 
-R    Y    G    W    B \
-1111111111000001111111111   Any card that is not green is possible.\
-0    0    0    0    0       Card color was not revealed.\
-00000                       Card rank was not revealed.
-
+```
+// R    Y    G    W    B
+// 1111111111000001111111111   Any card that is not green is possible.
+// 0    0    0    0    0       Card color was not revealed.
+// 00000                       Card rank was not revealed.
+```
 Uses <num_players> * <hand_size> *
 (<num_colors> * <num_ranks> + <num_colors> + <num_ranks>) bits.
 Returns the number of entries written to the encoding.
