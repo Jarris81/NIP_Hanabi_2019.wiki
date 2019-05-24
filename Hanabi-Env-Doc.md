@@ -273,8 +273,10 @@ discarded. For example, in a standard game, there are 3 cards of lowest rank
 (1), 1 card of highest rank (5), 2 of all else. So each color would be
 ordered like so:
 
-   LLL      H\
-   1100011101
+```
+//   LLL      H
+//   1100011101
+```
 
 This means for this color:
 - 2 cards of the lowest rank have been discarded
@@ -304,10 +306,12 @@ values are in color-major order, using <num_colors> * <num_ranks> bits per
 card. For example, if you knew nothing about a card, and a player revealed
 that is was green, the knowledge would be encoded as follows.
 
-R    Y    G    W    B \
-0000000000111110000000000   Only green cards are possible. \
-0    0    1    0    0       Card was revealed to be green. \
-00000                       Card rank was not revealed.
+```
+// R    Y    G    W    B
+// 0000000000111110000000000   Only green cards are possible.
+// 0    0    1    0    0       Card was revealed to be green.
+// 00000                       Card rank was not revealed.
+```
 
 Similarly, if the player revealed that one of your other cards was green, you
 would know that this card could not be green, resulting in:
