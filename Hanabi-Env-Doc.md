@@ -91,7 +91,7 @@ Observation Object contains ALL HANDS OF ALL PLAYERS
 ### !!!CAUTION!!! ###
 
 #### num_moves(): 
-- returns: total number of moves in this game (legal or not)
+- returns: total number of moves possible each turn (legal or not, depending on num_players and num_cards)
 
 #### step(): 
 take one step in the game
@@ -99,8 +99,8 @@ take one step in the game
 ##### Possible actions:
 - { 'action_type': 'PLAY', 'card_index': int }
 - { 'action_type': 'DISCARD', 'card_index': int }
-- { 'action_type': 'REVEAL_COLOR','color': str,'target_offset': int >=0}
-- { 'action_type': 'REVEAL_RANK','rank': str,'target_offset': int >=0}
+- { 'action_type': 'REVEAL_COLOR','color': str,'target_offset': int >=1}
+- { 'action_type': 'REVEAL_RANK','rank': str,'target_offset': int >=1}
 
 - returns: observation dict
 
