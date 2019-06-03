@@ -232,8 +232,8 @@ Important Object Notations
 Args:
       config: dict, With parameters for the game. Config takes the following
         keys and values.
-          - colors: int, Number of colors \in [2,5].
-          - ranks: int, Number of ranks \in [2,5].
+          - colors: int, Number of colors \in [1,5].
+          - ranks: int, Number of ranks \in [1,5].
           - players: int, Number of players \in [2,5].
           - hand_size: int, Hand size \in [4,5].
           - max_information_tokens: int, Number of information tokens (>=0).
