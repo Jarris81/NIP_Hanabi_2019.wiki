@@ -91,8 +91,8 @@ Observation Object contains ALL HANDS OF ALL PLAYERS
 ### !!!CAUTION!!! ###
 
 #### num_moves(): 
-- returns: total number of moves possible each turn (legal or not, depending on num_players and num_cards)
-
+- returns: total number of moves possible each turn (legal or not, depending on num_players and num_cards), i.e.
+  MaxDiscardMoves + MaxPlayMoves + MaxRevealColorMoves + MaxRevealRankMoves = hand_size + hand_size + (num_players_ - 1) * num_colors + (num_players_ - 1) * num_ranks
 #### step(): 
 take one step in the game
 - args: action dict
