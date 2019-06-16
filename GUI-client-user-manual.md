@@ -15,5 +15,6 @@ EXAMPLEs:
  - python3 client.py -e=1              [e: number of episodes agents will play if -n=0]
 Also, use -e=1 to finish games that have been aborted prematurely due to closed client, if unexpected behaviour arises from servercaching
  - python3 client.py --help [for more args and info]
+
 *** under construction ***
 Client performs auto-login with created accounts as per default. If this is not desired, delete the browsercache.
