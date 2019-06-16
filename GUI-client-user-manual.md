@@ -13,7 +13,7 @@ EXAMPLEs:
  - python3 client.py -n=0              [n: number of human players --> launches AGENT_ONLY mode]
  - python3 client.py -a simple simple  [a: agent classes as specified in ui_config.py]
  - python3 client.py -e=1              [e: number of episodes agents will play if -n=0]
-Also, use -e=1 to finish games that have been aborted prematurely due to closed client, if unexpected behaviour arises from servercaching
+Also, use -e=1 to finish running games (agents will auto-rejoin), that are hanging due to closed client
  - python3 client.py --help [for more args and info]
 
 *** under construction ***
