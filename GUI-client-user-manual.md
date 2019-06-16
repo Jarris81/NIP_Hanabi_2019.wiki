@@ -9,7 +9,7 @@ USAGE:
  - python3 client.py  [defaults to one human player and 2 simple agents]
  - open lobby before or after starting client and agents will join automatically 
 
-EXAMPLEs:
+EXAMPLEs (c.f. python3 client.py --help):
  - python3 client.py -n=0              [n: number of human players --> launches AGENT_ONLY mode]
  - python3 client.py -a simple simple  [a: agent classes as specified in ui_config.py]
  - python3 client.py -e=1              [e: number of episodes agents will play if -n=0]
