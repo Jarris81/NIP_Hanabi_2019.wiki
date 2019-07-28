@@ -17,4 +17,4 @@ Also, use -e=1 to finish running games (agents will auto-rejoin), that are hangi
  - python3 client.py --help [for more args and info]
 
 *** under construction ***
-Client performs auto-login with created accounts as per default. If this is not desired, delete the browsercache.
+Client performs auto-login with created accounts as per default. If this is not desired, delete browsercache or restart server.
